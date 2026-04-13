@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Profile Page</title>
+
+    <style>
+        body {
+            font-family: "Comic Sans MS", cursive, sans-serif;
+            background: linear-gradient(to right, #ffe4ec, #ffd6e8);
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #ff85a2;
+            color: white;
+            padding: 20px;
+            font-size: 28px;
+        }
+
+        nav {
+            background: #ffb6c1;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #ff4d6d;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+        section {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 20px;
+            width: 70%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 160px;
+            border-radius: 50%;
+            border: 5px solid #ffb6c1;
+            margin: 10px auto;
+            display: block;
+        }
+
+        h2 {
+            color: #ff4d6d;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 80%;
+        }
+
+        table, th, td {
+            border: 1px solid #ff85a2;
+        }
+
+        th {
+            background: #ffb6c1;
+            color: white;
+        }
+
+        th, td {
+            padding: 10px;
+        }
+
+        form {
+            width: 80%;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+            border-radius: 10px;
+            border: 1px solid #ffb6c1;
+        }
+
+        button {
+            background: #ff85a2;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #ff4d6d;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    💕 My Cute Profile 💕
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- Clickable Image -->
+    <section>
+        <a href="https://www.facebook.com/sylyxx" target="_blank">
+            <img src="https://scontent.fmnl8-2.fna.fbcdn.net/v/t39.30808-1/650133311_1575305187014382_6171883925038534532_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=111&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEdodeE-PFkEgLh8VgD-V7m13ObM-X120LXc5sz5fXbQvnKdVdU0XHkKttsJIjX-_h8kYtcT1oPdiibZmIpnKwF&_nc_ohc=_HRdvNV66IIQ7kNvwHFWckh&_nc_oc=Ado4aYXSUkLcBIpdvtCjYzDm7s5zOD88ZtxDwFZ1uNK5HKEc4OQ5pZp_yiK6x-z9a3o&_nc_zt=24&_nc_ht=scontent.fmnl8-2.fna&_nc_gid=vhZia-gAGHvYv08BPE0WcA&_nc_ss=7a3a8&oh=00_Af2OZ_YM565xuZMPGQRsIfaSaR3ybHtWTqrd2LfNh4Ccvg&oe=69E2DD18" alt="Profile Picture">
+        </a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>🌸 About Me 🌸</h2>
+        <p>Hi! I'm a student who loves cute designs, coding, and making pretty websites 💖</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>✨ My Skills ✨</h2>
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>Intermediate</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>💌 Contact Me 💌</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <br>
+            <button type="submit">Send 💕</button>
+        </form>
+    </section>
+
+</div>
+
+</body>
+</html>
